@@ -14,6 +14,7 @@ Everything runs in your browser with GitHub Codespaces and deploys to Streamlit 
 
 *Students: complete this section after deploying your app (see Section 7 of `LAB.md`). Answer the three questions in your own words (1–2 lines each) without using AI tools.*
 
+- Github Repo Link: https://github.com/ARTariqDev/SnapInventory
 - **Live app:** *https://wmcccjbrdtrumeoeh8nfma.streamlit.app/*
 
 ### Confidence threshold experiment
